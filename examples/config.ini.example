@@ -1,0 +1,10 @@
+[whisper]
+# Replace both values with your own endpoint and the server's model ID.
+url = http://127.0.0.1:8000/v1/audio/transcriptions
+model = replace-with-model-id
+# Leave language empty for server-side auto detection.
+language = de
+# @monitor for system audio, @input for the default microphone, or a pactl source name.
+source = @monitor
+output = ~/Transkripte
+max_minutes = 60
