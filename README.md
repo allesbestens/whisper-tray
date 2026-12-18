@@ -52,4 +52,8 @@ Whisper Tray nimmt **den Systemton oder eine wählbare Audioquelle** auf und tra
 - [Datenschutz und Sicherheitsgrenzen](SECURITY.md)
 - [Änderungsverlauf](CHANGELOG.md)
 
-Entwickelt und mit GNOME Wayland auf Manjaro getestet. Der Server ist nicht Teil des Projekts. Eine Weitergabelizenz ist noch nicht festgelegt.
+Entwickelt und mit GNOME Wayland auf Manjaro getestet. Der Server ist nicht Teil des Projekts.
+
+## Lizenz
+
+Whisper Tray steht unter der [MIT-Lizenz](LICENSE).
